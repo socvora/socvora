@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="SOCVORA Terminal Dossier">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="100%" stop-color="#0a1326"/>
+    </linearGradient>
+    <style>
+      .blink { animation: blinkCur 1.1s steps(1,end) infinite; }
+      @keyframes blinkCur { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="308" rx="14" fill="url(#termBg)" stroke="#1b3a5c" stroke-width="1.5"/>
+  <!-- Window chrome -->
+  <rect x="1" y="1" width="1198" height="38" rx="14" fill="#0d182d"/>
+  <rect x="1" y="25" width="1198" height="14" fill="#0d182d"/>
+  <line x1="1" y1="39" x2="1199" y2="39" stroke="#1b3a5c" stroke-width="1"/>
+  <circle cx="26" cy="20" r="6" fill="#f43f5e"/>
+  <circle cx="46" cy="20" r="6" fill="#f59e0b"/>
+  <circle cx="66" cy="20" r="6" fill="#10b981"/>
+  <text x="600" y="25" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12.5" font-weight="700" fill="#94a3b8">socvora@nullserse — zsh — operative_dossier.json</text>
+  <text x="1174" y="25" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11" font-weight="700" fill="#00e5ff">AES-256-GCM</text>
+
+  <!-- Terminal body -->
+  <g font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="13.8">
+    <text x="28" y="72" fill="#10b981" font-weight="700">socvora@nullserse</text>
+    <text x="174" y="72" fill="#94a3b8">:~/dossier$</text>
+    <text x="274" y="72" fill="#f1f5f9" font-weight="600">cat operative_profile.json</text>
+
+    <text x="28" y="102" fill="#64748b">{</text>
+    <text x="52" y="128"><tspan fill="#00e5ff">"operator"</tspan><tspan fill="#64748b">:</tspan> <tspan fill="#fde68a">"SOCVORA (Lê Trung Kiên)"</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="52" y="154"><tspan fill="#00e5ff">"role"</tspan><tspan fill="#64748b">:</tspan> <tspan fill="#fde68a">"SOC Analyst &amp; Blue Team · Security Researcher"</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="52" y="180"><tspan fill="#00e5ff">"education"</tspan><tspan fill="#64748b">:</tspan> <tspan fill="#fde68a">"Vietnam-Korea University of Information and Communication Technology (VKU) (2024 – 2029)"</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="52" y="206"><tspan fill="#00e5ff">"major"</tspan><tspan fill="#64748b">:</tspan> <tspan fill="#fde68a">"Bachelor of Engineering · Network Security"</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="52" y="232"><tspan fill="#00e5ff">"teams"</tspan><tspan fill="#64748b">:</tspan> <tspan fill="#a7f3d0">"VKU.Null4ce, Team Null4ce, Team NullSector"</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="52" y="258"><tspan fill="#00e5ff">"mission"</tspan><tspan fill="#64748b">:</tspan> <tspan fill="#f8fafc">"Detection Engineering · SIEM Triage · Network Forensics · Web Vulnerability Research"</tspan></text>
+    <text x="28" y="284" fill="#64748b">}</text>
+
+    <text x="868" y="284" fill="#10b981" font-weight="700">STATUS:</text>
+    <text x="932" y="284" fill="#f1f5f9" font-weight="700">READY FOR OPS</text>
+    <rect x="1050" y="271" width="9" height="16" fill="#00e5ff" class="blink"/>
+  </g>
+</svg>

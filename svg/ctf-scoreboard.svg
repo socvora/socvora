@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="348" viewBox="0 0 1200 348" role="img" aria-label="SOCVORA CTF Combat Record">
+  <defs>
+    <linearGradient id="ctfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040811"/>
+      <stop offset="100%" stop-color="#071226"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="346" rx="14" fill="url(#ctfBg)" stroke="#1b3a5c" stroke-width="1.4"/>
+  <text x="24" y="38" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="15" font-weight="800" letter-spacing="1.6" fill="#f1f5f9">CTF COMBAT RECORD  <tspan fill="#f59e0b">//  7 INTERNATIONAL COMPETITIONS</tspan></text>
+  <text x="1176" y="38" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11" font-weight="700" fill="#00e5ff">3 PODIUM FINISHES</text>
+
+  <!-- Table headers -->
+  <g font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#64748b">
+    <text x="40" y="68">COMPETITION</text>
+    <text x="370" y="68">TEAM</text>
+    <text x="582" y="68">STANDING</text>
+    <text x="882" y="68">DETAILS / SCORE</text>
+    <text x="1158" y="68" text-anchor="end">DATE</text>
+  </g>
+  <line x1="22" y1="75" x2="1178" y2="75" stroke="#1b3a5c" stroke-width="1"/>
+  
+  <g transform="translate(22,82)">
+    <rect width="1156" height="31" rx="6" fill="#0c182c" stroke="#fbbf24" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="31" rx="2" fill="#fbbf24"/>
+    <text x="18" y="20" font-family="'Inter','Segoe UI','DejaVu Sans',Arial,sans-serif" font-size="12.8" font-weight="700" fill="#f1f5f9">ESYA 2026 CTF</text>
+    <text x="348" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12" fill="#94a3b8">Team NullSector</text>
+    <text x="560" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12.2" font-weight="800" fill="#fbbf24">1st No-AI · 49th Overall</text>
+    <text x="860" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#f1f5f9">Achievement</text>
+    <text x="1136" y="20" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#64748b">2026-11-18</text>
+  </g>
+  <g transform="translate(22,118)">
+    <rect width="1156" height="31" rx="6" fill="#091323" stroke="#cbd5e1" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="31" rx="2" fill="#cbd5e1"/>
+    <text x="18" y="20" font-family="'Inter','Segoe UI','DejaVu Sans',Arial,sans-serif" font-size="12.8" font-weight="700" fill="#f1f5f9">Pointer Overflow CTF 2026</text>
+    <text x="348" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12" fill="#94a3b8">Team NullSector</text>
+    <text x="560" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12.2" font-weight="800" fill="#cbd5e1">2nd Academic Division</text>
+    <text x="860" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#f1f5f9">POCTF-2026-00351</text>
+    <text x="1136" y="20" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#64748b">2026-11-10</text>
+  </g>
+  <g transform="translate(22,154)">
+    <rect width="1156" height="31" rx="6" fill="#0c182c" stroke="#f97316" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="31" rx="2" fill="#f97316"/>
+    <text x="18" y="20" font-family="'Inter','Segoe UI','DejaVu Sans',Arial,sans-serif" font-size="12.8" font-weight="700" fill="#f1f5f9">Human vs Machine 01</text>
+    <text x="348" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12" fill="#94a3b8">VKU.Null4ce</text>
+    <text x="560" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12.2" font-weight="800" fill="#f97316">3rd Pure · 4th Overall</text>
+    <text x="860" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#f1f5f9">30,900 pts</text>
+    <text x="1136" y="20" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#64748b">2026-12-08</text>
+  </g>
+  <g transform="translate(22,190)">
+    <rect width="1156" height="31" rx="6" fill="#091323" stroke="#00e5ff" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="31" rx="2" fill="#00e5ff"/>
+    <text x="18" y="20" font-family="'Inter','Segoe UI','DejaVu Sans',Arial,sans-serif" font-size="12.8" font-weight="700" fill="#f1f5f9">Raijin CTF 2026</text>
+    <text x="348" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12" fill="#94a3b8">Team NullSector</text>
+    <text x="560" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12.2" font-weight="800" fill="#00e5ff">13th Overall</text>
+    <text x="860" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#f1f5f9">64 solves · 11,650 pts</text>
+    <text x="1136" y="20" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#64748b">2026-12-07</text>
+  </g>
+  <g transform="translate(22,226)">
+    <rect width="1156" height="31" rx="6" fill="#0c182c" stroke="#00e5ff" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="31" rx="2" fill="#00e5ff"/>
+    <text x="18" y="20" font-family="'Inter','Segoe UI','DejaVu Sans',Arial,sans-serif" font-size="12.8" font-weight="700" fill="#f1f5f9">NOV4CTF 2026</text>
+    <text x="348" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12" fill="#94a3b8">Team Null4ce</text>
+    <text x="560" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12.2" font-weight="800" fill="#00e5ff">18th Place</text>
+    <text x="860" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#f1f5f9">Official Jeopardy</text>
+    <text x="1136" y="20" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#64748b">2026-11-29</text>
+  </g>
+  <g transform="translate(22,262)">
+    <rect width="1156" height="31" rx="6" fill="#091323" stroke="#00e5ff" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="31" rx="2" fill="#00e5ff"/>
+    <text x="18" y="20" font-family="'Inter','Segoe UI','DejaVu Sans',Arial,sans-serif" font-size="12.8" font-weight="700" fill="#f1f5f9">TUCTF26</text>
+    <text x="348" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12" fill="#94a3b8">Team Null4ce</text>
+    <text x="560" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12.2" font-weight="800" fill="#00e5ff">27th Univ · 42nd Overall</text>
+    <text x="860" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#f1f5f9">Completion</text>
+    <text x="1136" y="20" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#64748b">2026-12-06</text>
+  </g>
+  <g transform="translate(22,298)">
+    <rect width="1156" height="31" rx="6" fill="#0c182c" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="31" rx="2" fill="#94a3b8"/>
+    <text x="18" y="20" font-family="'Inter','Segoe UI','DejaVu Sans',Arial,sans-serif" font-size="12.8" font-weight="700" fill="#f1f5f9">BCS CTF 2026</text>
+    <text x="348" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12" fill="#94a3b8">SOCVORA</text>
+    <text x="560" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="12.2" font-weight="800" fill="#94a3b8">49th Global (Team)</text>
+    <text x="860" y="20" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#f1f5f9">48h International</text>
+    <text x="1136" y="20" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','Consolas',monospace" font-size="11.5" fill="#64748b">2026-09-27</text>
+  </g>
+</svg>

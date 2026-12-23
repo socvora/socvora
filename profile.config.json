@@ -1,0 +1,149 @@
+{
+  "identity": {
+    "handle": "SOCVORA",
+    "full_name": "Lê Trung Kiên",
+    "display_name_ascii": "LE TRUNG KIEN",
+    "role": "SOC Analyst & Blue Team",
+    "secondary_roles": [
+      "Security Researcher",
+      "CTF Competitor"
+    ],
+    "status": "ACTIVE OPERATIVE",
+    "clearance": "ALPHA-LEVEL",
+    "org": "NULLSERSE CYBER DEFENSE LAB",
+    "teams": [
+      "VKU.Null4ce",
+      "Team Null4ce",
+      "Team NullSector"
+    ],
+    "education": {
+      "school": "Vietnam-Korea University of Information and Communication Technology (VKU)",
+      "short": "VKU — Network Security (2024–2029)",
+      "degree": "Bachelor of Engineering · Network Security",
+      "period": "2024 – 2029"
+    },
+    "tagline": "I don't chase fame. I hunt threats in the silence of the digital world.",
+    "focus": "Detection Engineering · SIEM Triage · Network Forensics · Web Vulnerability Research",
+    "dossier_image": "assets/socvora-dossier.jpg",
+    "profile_url": "https://nullserse.pages.dev/member/socvora",
+    "github_username": "socvora"
+  },
+  "theme": {
+    "bg_dark": "#040811",
+    "bg_mid": "#081224",
+    "bg_panel": "#0b1628",
+    "bg_panel_alt": "#0e1c33",
+    "border": "#1b3a5c",
+    "border_bright": "#00e5ff",
+    "accent_cyan": "#00e5ff",
+    "accent_blue": "#3b82f6",
+    "accent_green": "#10b981",
+    "accent_amber": "#f59e0b",
+    "accent_red": "#f43f5e",
+    "accent_purple": "#8b5cf6",
+    "text_primary": "#f1f5f9",
+    "text_secondary": "#94a3b8",
+    "text_muted": "#64748b"
+  },
+  "hero_kpis": [
+    { "label": "PUBLISHED CVE", "value": "CVE-2026-147144", "color": "accent_red" },
+    { "label": "ESYA 2026 (NO AI)", "value": "#1 PLACE", "color": "accent_amber" },
+    { "label": "POCTF 2026 (ACAD)", "value": "#2 PLACE", "color": "accent_cyan" },
+    { "label": "HvM 01 (PURE)", "value": "#3 / #4 ALL", "color": "accent_green" }
+  ],
+  "cve_spotlight": {
+    "id": "CVE-2026-147144",
+    "severity": "MEDIUM",
+    "cvss": "6.8",
+    "type": "Stored Cross-Site Scripting (XSS)",
+    "target": "Sizor Product Size Chart for WooCommerce (<= 2.1.6)",
+    "fixed_in": "2.1.7",
+    "submission": "WPScan #67174",
+    "advisory_url": "https://wpscan.com/vulnerability/0f5322a4-f5e4-4079-b689-caeb755ffeb9",
+    "writeup_url": "https://nullserse.pages.dev/posts/cve-2026-147144-stored-xss-in-sizor-product-size-chart-for-woocommerce",
+    "summary_line_1": "Insufficient authorization checks in the size chart designer allowed Author-level users to inject",
+    "summary_line_2": "unsanitized column class event handlers, executing arbitrary JavaScript in an admin browser."
+  },
+  "skills_groups": [
+    {
+      "title": "BLUE TEAM & SOC",
+      "color": "accent_cyan",
+      "items": [
+        { "name": "Cybersecurity Fundamentals", "level": 55 },
+        { "name": "SOC Operations", "level": 45 },
+        { "name": "SIEM Alert Triage", "level": 45 },
+        { "name": "SIEM Fundamentals", "level": 40 },
+        { "name": "Incident Analysis", "level": 40 },
+        { "name": "Log Analysis", "level": 40 }
+      ]
+    },
+    {
+      "title": "NETWORK & SYSTEMS",
+      "color": "accent_blue",
+      "items": [
+        { "name": "Linux CLI", "level": 65 },
+        { "name": "Computer Networking", "level": 60 },
+        { "name": "Kali Linux", "level": 60 },
+        { "name": "TCP/IP", "level": 55 },
+        { "name": "Network Traffic Analysis", "level": 45 }
+      ]
+    },
+    {
+      "title": "TOOLS, CODE & DEVOPS",
+      "color": "accent_green",
+      "items": [
+        { "name": "Nmap", "level": 50 },
+        { "name": "Wireshark", "level": 50 },
+        { "name": "Docker", "level": 50 },
+        { "name": "Burp Suite", "level": 45 },
+        { "name": "JavaScript", "level": 45 },
+        { "name": "Python", "level": 40 }
+      ]
+    },
+    {
+      "title": "FORENSICS & CRYPTO",
+      "color": "accent_purple",
+      "items": [
+        { "name": "Digital Forensics", "level": 55 },
+        { "name": "Cryptography Fundamentals", "level": 45 },
+        { "name": "Steganography", "level": 40 }
+      ]
+    }
+  ],
+  "ctf_records": [
+    { "event": "ESYA 2026 CTF", "team": "Team NullSector", "rank": "1st No-AI · 49th Overall", "meta": "Achievement", "date": "2026-11-18", "tier": "gold" },
+    { "event": "Pointer Overflow CTF 2026", "team": "Team NullSector", "rank": "2nd Academic Division", "meta": "POCTF-2026-00351", "date": "2026-11-10", "tier": "silver" },
+    { "event": "Human vs Machine 01", "team": "VKU.Null4ce", "rank": "3rd Pure · 4th Overall", "meta": "30,900 pts", "date": "2026-12-08", "tier": "bronze" },
+    { "event": "Raijin CTF 2026", "team": "Team NullSector", "rank": "13th Overall", "meta": "64 solves · 11,650 pts", "date": "2026-12-07", "tier": "cyan" },
+    { "event": "NOV4CTF 2026", "team": "Team Null4ce", "rank": "18th Place", "meta": "Official Jeopardy", "date": "2026-11-29", "tier": "cyan" },
+    { "event": "TUCTF26", "team": "Team Null4ce", "rank": "27th Univ · 42nd Overall", "meta": "Completion", "date": "2026-12-06", "tier": "cyan" },
+    { "event": "BCS CTF 2026", "team": "SOCVORA", "rank": "49th Global (Team)", "meta": "48h International", "date": "2026-09-27", "tier": "slate" }
+  ],
+  "featured_project": {
+    "name": "mini-soc-platform",
+    "url": "https://github.com/socvora/mini-soc-platform",
+    "language": "Python",
+    "description": "Lightweight, zero-dependency Python Mini-SOC platform unifying Wazuh SIEM/HIDS and Suricata NIDS telemetry with durable outbox ingestion, multi-step correlation, SHA-256 evidence tracking, and TTL-based nftables active response.",
+    "highlights": [
+      "Wazuh SIEM/HIDS + Suricata NIDS unified telemetry",
+      "Durable outbox ingestion & multi-step alert correlation",
+      "SHA-256 evidence integrity tracking & TTL nftables active response"
+    ]
+  },
+  "contact": {
+    "email": "socvora@gmail.com",
+    "github": "https://github.com/socvora",
+    "linkedin": "https://www.linkedin.com/in/socvora-undefined-088952442",
+    "telegram": "https://t.me/SOCVORA",
+    "discord": "https://discord.com/users/1533051561712947252",
+    "facebook": "https://www.facebook.com/share/1A95o9VVtQ/",
+    "instagram": "https://www.instagram.com/socvora",
+    "tiktok": "https://www.tiktok.com/@socvora0",
+    "phone_optional": ""
+  },
+  "quote_footer": {
+    "quote": "I don't chase fame. I hunt threats in the silence of the digital world.",
+    "subtext": "SOCVORA  //  LÊ TRUNG KIÊN  ·  NULLSERSE CYBER DEFENSE LAB  ·  AES-256-GCM",
+    "status": "ALL NODES SECURE  ·  DEFENSE ACTIVE"
+  }
+}
